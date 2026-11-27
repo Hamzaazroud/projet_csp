@@ -1,0 +1,43 @@
+|interface
+Clk => IrqEN.CLK
+Clk => start_reg.CLK
+Clk => Irq.CLK
+Rst_n => IrqEN.ACLR
+Rst_n => start_reg.ACLR
+Rst_n => Irq.ACLR
+synchRst_n => Irq.OUTPUTSELECT
+Addr[0] => Equal0.IN0
+Addr[0] => Equal1.IN1
+Addr[0] => Equal2.IN1
+Addr[1] => Equal0.IN1
+Addr[1] => Equal1.IN0
+Addr[1] => Equal2.IN0
+Wr => decodeur.IN1
+Wr => decodeur.IN1
+Rd => decodeur.IN1
+dataIn[0] => start_reg.DATAB
+dataIn[1] => IrqEN.DATAIN
+dataIn[2] => ~NO_FANOUT~
+dataIn[3] => ~NO_FANOUT~
+dataIn[4] => ~NO_FANOUT~
+dataIn[5] => ~NO_FANOUT~
+dataIn[6] => ~NO_FANOUT~
+dataIn[7] => ~NO_FANOUT~
+D_Out[0] << D_Out.DB_MAX_OUTPUT_PORT_TYPE
+D_Out[1] << D_Out.DB_MAX_OUTPUT_PORT_TYPE
+D_Out[2] << D_Out.DB_MAX_OUTPUT_PORT_TYPE
+D_Out[3] << <GND>
+D_Out[4] << <GND>
+D_Out[5] << <GND>
+D_Out[6] << <GND>
+D_Out[7] << <GND>
+set_Irq => Irq.OUTPUTSELECT
+Fifo_Full => D_Out.DATAB
+Fifo_Empty => D_Out.DATAB
+raz_start => start_reg.OUTPUTSELECT
+Irq_ELN_n << Irq_ELN_n.DB_MAX_OUTPUT_PORT_TYPE
+ldCtrl << decodeur.DB_MAX_OUTPUT_PORT_TYPE
+start << start_reg.DB_MAX_OUTPUT_PORT_TYPE
+WrFifo << WrFifo.DB_MAX_OUTPUT_PORT_TYPE
+
+

@@ -1,0 +1,89 @@
+{
+	"partitions" : [
+		{
+			"name" : "Top",
+			"pins" : [
+				{
+					"name" : "D_Out[0]",
+					"strict" : false
+				},
+				{
+					"name" : "D_Out[1]",
+					"strict" : false
+				},
+				{
+					"name" : "D_Out[2]",
+					"strict" : false
+				},
+				{
+					"name" : "Irq_ELN_n",
+					"strict" : false
+				},
+				{
+					"name" : "ldCtrl",
+					"strict" : false
+				},
+				{
+					"name" : "start",
+					"strict" : false
+				},
+				{
+					"name" : "WrFifo",
+					"strict" : false
+				},
+				{
+					"name" : "Addr[0]",
+					"strict" : false
+				},
+				{
+					"name" : "Addr[1]",
+					"strict" : false
+				},
+				{
+					"name" : "Rd",
+					"strict" : false
+				},
+				{
+					"name" : "Fifo_Empty",
+					"strict" : false
+				},
+				{
+					"name" : "Fifo_Full",
+					"strict" : false
+				},
+				{
+					"name" : "Wr",
+					"strict" : false
+				},
+				{
+					"name" : "dataIn[0]",
+					"strict" : false
+				},
+				{
+					"name" : "raz_start",
+					"strict" : false
+				},
+				{
+					"name" : "Clk",
+					"strict" : false
+				},
+				{
+					"name" : "Rst_n",
+					"strict" : false
+				},
+				{
+					"name" : "dataIn[1]",
+					"strict" : false
+				},
+				{
+					"name" : "synchRst_n",
+					"strict" : false
+				},
+				{
+					"name" : "set_Irq",
+					"strict" : false
+				}
+			]
+		}
+	]
+}
