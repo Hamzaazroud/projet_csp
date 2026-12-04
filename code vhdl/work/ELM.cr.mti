@@ -1,17 +1,4 @@
-{C:/Users/Usuario/Desktop/projet_csp/code vhdl/ELN.vhd} {0 {vcom -work work -2002 -explicit -stats=none {C:/Users/Usuario/Desktop/projet_csp/code vhdl/ELN.vhd}
-Model Technology ModelSim - Intel FPGA Edition vcom 10.5b Compiler 2016.10 Oct  5 2016
--- Loading package STANDARD
--- Loading package TEXTIO
--- Loading package std_logic_1164
--- Loading package NUMERIC_STD
--- Compiling entity interface
--- Compiling architecture rtl of interface
--- Compiling entity TX
--- Compiling architecture RTL of TX
-** Warning: C:/Users/Usuario/Desktop/projet_csp/code vhdl/ELN.vhd(166): (vcom-1275) Arguments of overloaded "xor" operator are not the same length (8 vs. 4).
-** Error: C:/Users/Usuario/Desktop/projet_csp/code vhdl/ELN.vhd(191): near "EOF": syntax error
-
-} {12.0 13.0} {}} {C:/Users/Usuario/Desktop/projet_csp/code vhdl/FIFO_nMots_mBits.vhd} {1 {vcom -work work -2002 -explicit -stats=none {C:/Users/Usuario/Desktop/projet_csp/code vhdl/FIFO_nMots_mBits.vhd}
+{C:/Users/Usuario/Desktop/projet_csp/code vhdl/FIFO_nMots_mBits.vhd} {1 {vcom -work work -2002 -explicit -stats=none {C:/Users/Usuario/Desktop/projet_csp/code vhdl/FIFO_nMots_mBits.vhd}
 Model Technology ModelSim - Intel FPGA Edition vcom 10.5b Compiler 2016.10 Oct  5 2016
 -- Loading package STANDARD
 -- Loading package TEXTIO
@@ -19,5 +6,13 @@ Model Technology ModelSim - Intel FPGA Edition vcom 10.5b Compiler 2016.10 Oct  
 -- Loading package NUMERIC_STD
 -- Compiling entity FIFO_nMots_mBits
 -- Compiling architecture rtl of FIFO_nMots_mBits
+
+} {} {}} {C:/Users/Usuario/Desktop/projet_csp/code vhdl/work/test.vhd} {1 {vcom -work work -2002 -explicit -stats=none {C:/Users/Usuario/Desktop/projet_csp/code vhdl/work/test.vhd}
+Model Technology ModelSim - Intel FPGA Edition vcom 10.5b Compiler 2016.10 Oct  5 2016
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Compiling entity compteur
+-- Compiling architecture rtl of compteur
 
 } {} {}}

@@ -2,18 +2,22 @@ library IEEE;
 use IEEE.std_logic_1164.all;
 use IEEE.numeric_std.all;
 
-entity fsm is
-  port( Clk, syncRst_n : in std_logic;
-        Tick, Stuff, FIFOEmpty,EndBit,Start : in std_logic;
-        Load,RdFIFO,init,TickData,setIrqF,razStart,FanEn,CrcEn,CrcInit : out std_logic;
+entity Traitement  is
+  port( Clk ,syncRst_n: in std_logic;
+        Stuff, FIFOEmpty,Start : in std_logic;
+        Load,RdFIFO,init,setIrqF,razStart,FanEn,CrcEn,CrcInit : out std_logic;
         SelTx : out std_logic_vector(1 downto 0);
         SelLoad: out std_logic);
-end fsm;
+end Traitement ;
 
 
-architecture arch_fsm of fsm is
+architecture RTL of  Traitement is 
+
 type state_fsm is (InitState, Fanion, Data, StuffingData, StuffingCRC, CRC);
 signal  current_state, next_state : state_fsm;
+signal    Tick ,EndBit ,TickData: std_logic ;   
+signal  dev  : integer  range 0 to 7 ; 
+signal  dev_do : integer  range 0 to 7 ;
 
 begin
 
@@ -24,7 +28,7 @@ begin
     end if;
 end process;
 
-process(current_state, Tick, Stuff, FIFOEmpty, EndBit, Start)
+FSM : process(current_state, Tick, Stuff, FIFOEmpty, EndBit, Start)
 begin
     next_state <= current_state;
     Load    <= '0';
@@ -156,5 +160,37 @@ begin
         when others =>
             next_state <= InitState;
     end case;
-    end process;
-end arch_fsm;
+    end process FSM ; 
+
+ freq_div_o : process (Clk,syncRst_n)  
+begin 
+	if syncRst_n = '1' then 
+		Tick <= '0' ; 
+	elsif  rising_edge (Clk) then 
+		if dev = 7 then 
+			Tick <= '1' ; 
+			dev <= 0 ; 
+		else 
+			dev <=dev +1 ;
+			Tick <= '0' ;
+		end if ;  
+	 
+	end if ; 
+	
+	end process  freq_div_o ; 
+
+compteur_do : process (Clk , syncRst_n ) 
+begin 
+	if syncRst_n = '0' then 
+		EndBit <= '0' ; 
+	elsif rising_edge(Clk ) then 
+		if TickData = '1'  and  dev_do = 7 then 
+			EndBit <= '1' ; 	
+			dev_do  <= 0 ; 
+		else   
+			EndBit <= '0' ; 
+		end if ; 
+		end if ; 
+end process  compteur_do  ;
+	
+end RTL ;

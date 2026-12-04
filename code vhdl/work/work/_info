@@ -8,107 +8,284 @@ z2
 !i10f 100
 cModel Technology
 dC:/Users/Usuario/Desktop/RessourcesCSP_Labo2_DE0_CV
+Ecompteur
+Z0 w1795788610
+Z1 DPx3 std 6 textio 0 22 zE1`LPoLg^DX3Oz^4Fj1K3
+Z2 DPx4 ieee 14 std_logic_1164 0 22 eNV`TJ_GofJTzYa?f<@Oe1
+Z3 dC:/Users/Usuario/Desktop/projet_csp/code vhdl/work
+Z4 8C:/Users/Usuario/Desktop/projet_csp/code vhdl/work/test.vhd
+Z5 FC:/Users/Usuario/Desktop/projet_csp/code vhdl/work/test.vhd
+l0
+L4
+VeCg8cbHNfaU[zYcUJR?8T3
+!s100 O21@AJ_fMIBXRZkhIXEH`2
+Z6 OV;C;10.5b;63
+32
+Z7 !s110 1796329788
+!i10b 1
+Z8 !s108 1796329788.000000
+Z9 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/Users/Usuario/Desktop/projet_csp/code vhdl/work/test.vhd|
+Z10 !s107 C:/Users/Usuario/Desktop/projet_csp/code vhdl/work/test.vhd|
+!i113 1
+Z11 o-work work -2002 -explicit
+Z12 tExplicit 1 CvgOpt 0
+Artl
+R1
+R2
+DEx4 work 8 compteur 0 22 eCg8cbHNfaU[zYcUJR?8T3
+l15
+L13
+V[Aj4]OKHKX10jTYnb=ikS0
+!s100 aLo487CUkV0EZnkdSW2:C0
+R6
+32
+R7
+!i10b 1
+R8
+R9
+R10
+!i113 1
+R11
+R12
+Eeln_top
+Z13 w1796329784
+R1
+R2
+R3
+Z14 8C:/Users/Usuario/Desktop/projet_csp/code vhdl/ELN.vhd
+Z15 FC:/Users/Usuario/Desktop/projet_csp/code vhdl/ELN.vhd
+l0
+L461
+V?K7J4F?CljDlOa0W5Wn4a1
+!s100 RF2MYaF6:4YFj;<a5Ebzn1
+R6
+32
+Z16 !s110 1796329796
+!i10b 1
+Z17 !s108 1796329796.000000
+Z18 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/Users/Usuario/Desktop/projet_csp/code vhdl/ELN.vhd|
+Z19 !s107 C:/Users/Usuario/Desktop/projet_csp/code vhdl/ELN.vhd|
+!i113 1
+R11
+R12
+Artl
+Z20 DEx4 work 2 tx 0 22 9IL3FU1HZV09KX9Y_B<731
+Z21 DEx4 work 10 traitement 0 22 Ya;l2WnC13aRf`[e?E2n?3
+Z22 DPx4 ieee 11 numeric_std 0 22 :ASDNFgHXf_ih3J@9F3Ze1
+Z23 DEx4 work 16 fifo_nmots_mbits 0 22 mGL][]H:kI^j6lX9MAKP33
+Z24 DEx4 work 9 interface 0 22 26Oh3<BIFmEUBIn<di02F1
+Z25 DEx4 work 10 reset_sync 0 22 6CIY;hj<Of5JkXA43g45i3
+R1
+R2
+Z26 DEx4 work 7 eln_top 0 22 ?K7J4F?CljDlOa0W5Wn4a1
+l482
+L474
+Z27 VhA0JZjdHg9gjLJ7@QHOaf1
+Z28 !s100 90zDlXJ2^ICTib=47Y0ZP0
+R6
+32
+R16
+!i10b 1
+R17
+R18
+R19
+!i113 1
+R11
+R12
 Efifo_nmots_mbits
-Z0 w1383837117
-Z1 DPx4 ieee 11 numeric_std 0 22 :ASDNFgHXf_ih3J@9F3Ze1
-Z2 DPx3 std 6 textio 0 22 zE1`LPoLg^DX3Oz^4Fj1K3
-Z3 DPx4 ieee 14 std_logic_1164 0 22 eNV`TJ_GofJTzYa?f<@Oe1
-Z4 dC:/Users/Usuario/Desktop/projet_csp/code vhdl/work
-Z5 8C:/Users/Usuario/Desktop/projet_csp/code vhdl/FIFO_nMots_mBits.vhd
-Z6 FC:/Users/Usuario/Desktop/projet_csp/code vhdl/FIFO_nMots_mBits.vhd
+Z29 w1383837117
+R22
+R1
+R2
+R3
+Z30 8C:/Users/Usuario/Desktop/projet_csp/code vhdl/FIFO_nMots_mBits.vhd
+Z31 FC:/Users/Usuario/Desktop/projet_csp/code vhdl/FIFO_nMots_mBits.vhd
 l0
 L5
 VmGL][]H:kI^j6lX9MAKP33
 !s100 b2<8LJNbUzaPnLn<jP1?J2
-Z7 OV;C;10.5b;63
+R6
 32
-Z8 !s110 1795193668
+R7
 !i10b 1
-Z9 !s108 1795193668.000000
-Z10 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/Users/Usuario/Desktop/projet_csp/code vhdl/FIFO_nMots_mBits.vhd|
-Z11 !s107 C:/Users/Usuario/Desktop/projet_csp/code vhdl/FIFO_nMots_mBits.vhd|
+R8
+Z32 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/Users/Usuario/Desktop/projet_csp/code vhdl/FIFO_nMots_mBits.vhd|
+Z33 !s107 C:/Users/Usuario/Desktop/projet_csp/code vhdl/FIFO_nMots_mBits.vhd|
 !i113 1
-Z12 o-work work -2002 -explicit
-Z13 tExplicit 1 CvgOpt 0
+R11
+R12
 Artl
+R22
 R1
 R2
-R3
-DEx4 work 16 fifo_nmots_mbits 0 22 mGL][]H:kI^j6lX9MAKP33
+R23
 l19
 L15
 VN=Z:DLj4Y[`m8T0[BN04[1
 !s100 YNaW:ei_CNi4a745m4`SF3
-R7
+R6
 32
-R8
+R7
 !i10b 1
-R9
-R10
-R11
+R8
+R32
+R33
 !i113 1
+R11
 R12
-R13
 Einterface
-Z14 w1795193659
+R13
 R1
 R2
 R3
-R4
-Z15 8C:/Users/Usuario/Desktop/projet_csp/code vhdl/ELN.vhd
-Z16 FC:/Users/Usuario/Desktop/projet_csp/code vhdl/ELN.vhd
+R14
+R15
 l0
-L5
-VP]8=SNln98K_5980kTL:e3
-!s100 3BQX8ZjI2i4YVY]`<O19B0
-R7
+L33
+V26Oh3<BIFmEUBIn<di02F1
+!s100 ;XXfdb6=bPmNmGFI1?Hi63
+R6
 32
-R8
+R16
 !i10b 1
-R9
-Z17 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/Users/Usuario/Desktop/projet_csp/code vhdl/ELN.vhd|
-Z18 !s107 C:/Users/Usuario/Desktop/projet_csp/code vhdl/ELN.vhd|
+R17
+R18
+R19
 !i113 1
+R11
 R12
-R13
 Artl
 R1
 R2
-R3
-Z19 DEx4 work 9 interface 0 22 P]8=SNln98K_5980kTL:e3
-l35
-L25
-Z20 VQzlXQOTE0]a7mK4m3T`7`3
-Z21 !s100 ic;[@W;bc=DENQBWncCXd1
-R7
+R24
+l61
+L53
+Z34 VlgYQX1Dc8:4QfE[_MBJN33
+Z35 !s100 nU81LT<B=e;bnAeNE`2az3
+R6
 32
-R8
+R16
 !i10b 1
-R9
 R17
 R18
+R19
 !i113 1
+R11
 R12
+Ereset_sync
 R13
-Etx
-R14
 R1
 R2
 R3
-R4
+R14
 R15
-R16
 l0
-L111
-VffCX5JOj7f4Eo9Ofo6OUB1
-!s100 Lbi=bd>H11@`]Q9cZA1V00
-R7
+L4
+V6CIY;hj<Of5JkXA43g45i3
+!s100 @f^WAm561U`NV`Sho4FmE0
+R6
 32
-R8
+R16
 !i10b 1
-R9
 R17
 R18
+R19
 !i113 1
+R11
 R12
+Artl
+R1
+R2
+R25
+l15
+L12
+Z36 Vb?nCnkZ2SkHQ<AHehaFic0
+Z37 !s100 Zg:BSNFXJ9XbM028We>=c2
+R6
+32
+R16
+!i10b 1
+R17
+R18
+R19
+!i113 1
+R11
+R12
+Etraitement
 R13
+R1
+R2
+R3
+R14
+R15
+l0
+L122
+VYa;l2WnC13aRf`[e?E2n?3
+!s100 CPg5H;o6WfPeigf78VIlL0
+R6
+32
+R16
+!i10b 1
+R17
+R18
+R19
+!i113 1
+R11
+R12
+Artl
+R1
+R2
+R21
+l141
+L133
+Z38 VHhF<`FCPPYMj3GFKH5[^T3
+Z39 !s100 Cc]o_gCNCgNZAgY5@_MN[3
+R6
+32
+R16
+!i10b 1
+R17
+R18
+R19
+!i113 1
+R11
+R12
+Etx
+R13
+R1
+R2
+R3
+R14
+R15
+l0
+L325
+V9IL3FU1HZV09KX9Y_B<731
+!s100 ozRgdAk4B9HV9S=MA1LZ10
+R6
+32
+R16
+!i10b 1
+R17
+R18
+R19
+!i113 1
+R11
+R12
+Artl
+R1
+R2
+R20
+l356
+L342
+Z40 Vn<HlaZTMA8FDBE^HR`c=f1
+Z41 !s100 XXQz^K1g6WE?2ZQW51l8G3
+R6
+32
+R16
+!i10b 1
+R17
+R18
+R19
+!i113 1
+R11
+R12
